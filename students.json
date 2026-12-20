@@ -1,0 +1,12 @@
+[
+    {
+        "name": "ee",
+        "age": 33,
+        "course": "rr"
+    },
+    {
+        "name": "gg",
+        "age": 66,
+        "course": "jj"
+    }
+]
