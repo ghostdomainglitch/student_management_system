@@ -100,6 +100,7 @@ def update_student():
                     continue
                 else:
                     print("Student age updated succesfully")
+                    student['age'] = new_age
                     break
             except ValueError:
                 print("Enter a valid age")
